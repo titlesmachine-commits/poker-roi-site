@@ -21,4 +21,26 @@ nav { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
 .brand span { color: var(--accent); }
 h1 { font-size: 2rem; line-height: 1.15; }
 h2 { font-size: 1.25rem; margin-top: 28px; }
+.feature {
+  background: var(--card);
+  border: 1px solid #d8d8e0;
+  border-left: 4px solid var(--accent);
+  border-radius: 12px;
+  padding: 16px 18px 6px;
+  margin-top: 28px;
+}
+.feature h2 { margin-top: 4px; }
+.feature p { margin: 0 0 12px; }
+.kicker {
+  margin: 0;
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
 footer { color: var(--muted); margin-top: 32px; }
+@media (max-width: 480px) {
+  h1 { font-size: 1.65rem; }
+  .wrap { padding: 16px; }
+}

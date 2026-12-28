@@ -16,4 +16,4 @@ To replace them later:
 1. Put new PNG or JPEG captures in `assets/screens/source/`, using the same base names (`01-dashboard.png`, `02-ai-report.png`, and so on).
 2. From the repo root, run `scripts/optimize-screenshots.sh`.
 
-The script writes 780px-wide WebP files over the names above. Keep those filenames so the HTML does not need to change.
+The script writes 780px-wide WebP files over the names above. Keep those filenames. After replacing the files, bump the `?v=` query string on the screenshot URLs in `index.html` so browsers fetch the new images.
